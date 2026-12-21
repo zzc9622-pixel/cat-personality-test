@@ -1,0 +1,161 @@
+/* ==========================================================================
+   Butter Hatch — Unified Design Tokens
+   Strictly derived from DESIGN.md (version: alpha)
+   Rule: No #FFFFFF, no #000000, no gradients, no grey fills.
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------------
+     1. Color Palette — Paper & Surfaces
+     ------------------------------------------------------------------------ */
+  --bh-paper: #F0EAD8;           /* Base screen, tab bar, "not yet" markers */
+  --bh-sheet: #F7F5EC;           /* Summary / chart sheet, light plate subject fill */
+  --bh-sticker: #FDFCF7;         /* Hero sticker, small stickers, note card, round keys */
+  --bh-hairline: #D9D2BD;        /* 1px rules, dividers, gauge/progress tracks */
+
+  /* ------------------------------------------------------------------------
+     2. Color Palette — Ink & Text
+     ------------------------------------------------------------------------ */
+  --bh-ink: #222322;             /* Titles, numbers, line art, primary capsule, selected */
+  --bh-warm-ink: #38332C;        /* Secondary links, dark plate ground, shadow tint */
+  --bh-secondary: #696457;       /* Caps labels, asides, timestamps, inactive tabs */
+  --bh-faint: #ABA38C;           /* Disabled, future step marker outlines */
+  --bh-dark-subject: #554E43;    /* Subject fill on dark warm-ink plates */
+
+  /* ------------------------------------------------------------------------
+     3. Color Palette — Spot & Semantic Colours
+     ------------------------------------------------------------------------ */
+  --bh-butter: #F8E098;          /* Off-register print spot & current marker ONLY */
+  --bh-green: #218871;           /* Bottle green: live dot, status pill, gauge arc, badge */
+  --bh-brick: #B4533C;           /* Derived error/destructive text & 1.5px outline only */
+
+  /* ------------------------------------------------------------------------
+     4. Color Palette — Plate Grounds (3:4 Picture Plates ONLY)
+     ------------------------------------------------------------------------ */
+  --bh-plate-sage: #97A59A;
+  --bh-plate-clay: #D3A48C;
+  --bh-plate-dusk: #9DAAB4;
+  --bh-plate-plum: #B7A0AB;
+  --bh-plate-straw: #E9D08A;
+  --bh-plate-olive: #AEAA82;
+  --bh-plate-dark: #38332C;
+
+  /* ------------------------------------------------------------------------
+     5. Stroke & Edge Tokens
+     ------------------------------------------------------------------------ */
+  --bh-edge-hairline: 1px solid var(--bh-hairline);
+  --bh-edge-sticker: 0.75px solid rgba(34, 35, 34, 0.07);
+  --bh-edge-plate: 0.75px solid rgba(34, 35, 34, 0.14);
+  --bh-edge-plate-keyline: rgba(34, 35, 34, 0.55);
+  --bh-edge-plate-keyline-dark: rgba(248, 224, 152, 0.55);
+  --bh-stroke-pen: 1.75px;
+  --bh-stroke-ui: 1.5px;
+
+  /* ------------------------------------------------------------------------
+     6. Typography Families
+     Latin/digits in Georgia Bold/Italic; Chinese in PingFang SC (no fake italic).
+     ------------------------------------------------------------------------ */
+  --bh-font-serif: 'Georgia', 'Noto Serif SC', 'Source Han Serif SC', 'STZhongsong', 'Songti SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', serif;
+  --bh-font-label: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Helvetica Neue', 'Microsoft YaHei', sans-serif;
+  --bh-font-hand: 'Bradley Hand', 'Segoe Print', 'KaiTi', 'STKaiti', 'Noto Serif SC', 'PingFang SC', cursive;
+
+  /* ------------------------------------------------------------------------
+     7. Typography Scale (measured for 430–440px viewport)
+     ------------------------------------------------------------------------ */
+  --bh-text-cover: 50px;         /* Cover headline (57pt Latin / 50px CJK balanced) */
+  --bh-text-sheet: 40px;         /* Sheet period/section display title */
+  --bh-text-detail: 30px;        /* Detail hero title beside plate */
+  --bh-text-gauge: 26px;         /* Number inside half-circle gauge */
+  --bh-text-screen: 22px;        /* Screen header title & hero sticker title */
+  --bh-text-figure: 22px;        /* Headline numbers in figure strip */
+  --bh-text-section: 20px;       /* Section head */
+  --bh-text-hand: 19px;          /* Note card handwritten text */
+  --bh-text-button: 18px;        /* Primary capsule button label */
+  --bh-text-row: 16px;           /* List row, timeline step, badge title */
+  --bh-text-tab: 15px;           /* Text tab & italic text link */
+  --bh-text-item: 14.5px;        /* Shelf grid item title */
+  --bh-text-aside: 13.5px;       /* Italic/regular aside, subtitle */
+  --bh-text-small-fig: 13.5px;   /* Percentage & small bold figure */
+  --bh-text-pill: 12.5px;        /* Green status pill label */
+  --bh-text-meta: 12px;          /* Right-aligned meta/time */
+  --bh-text-tabbar: 10.5px;      /* Bottom tab bar label */
+  --bh-text-caps: 9.5px;         /* Tracked uppercase / CJK micro label */
+  --bh-text-caps-sm: 8.5px;      /* Grid caption & gauge sub-label */
+
+  --bh-track-caps: 0.13em;       /* 13% tracking for Latin caps labels */
+  --bh-track-cjk-label: 0.06em;  /* Gentle tracking for Chinese micro labels */
+  --bh-track-tight: -0.02em;
+
+  /* ------------------------------------------------------------------------
+     8. Spacing Scale (2px base unit)
+     ------------------------------------------------------------------------ */
+  --bh-space-2: 2px;
+  --bh-space-4: 4px;
+  --bh-space-6: 6px;
+  --bh-space-8: 8px;
+  --bh-space-10: 10px;
+  --bh-space-12: 12px;
+  --bh-space-14: 14px;
+  --bh-space-16: 16px;
+  --bh-space-18: 18px;
+  --bh-space-20: 20px;
+  --bh-space-24: 24px;
+  --bh-space-26: 26px;
+
+  --bh-margin-x: 20px;
+  --bh-margin-cover: 24px;
+  --bh-margin-sheet: 16px;
+
+  /* ------------------------------------------------------------------------
+     9. Radius Scale
+     ------------------------------------------------------------------------ */
+  --bh-radius-plate-sm: 6px;     /* Row plates (40x52) */
+  --bh-radius-plate: 8px;        /* Grid & hero sticker plates */
+  --bh-radius-plate-lg: 10px;    /* Detail hero plate */
+  --bh-radius-note: 14px;        /* Note card & sketch sticker */
+  --bh-radius-hero: 18px;        /* Hero sticker */
+  --bh-radius-sheet: 20px;       /* Sheet & gauge sticker */
+  --bh-radius-pill: 9999px;      /* Capsules, status pills, round keys, thin bars */
+
+  /* ------------------------------------------------------------------------
+     10. Depth & Elevation (Warm Ink #38332C Shadows ONLY)
+     ------------------------------------------------------------------------ */
+  --bh-shadow-none: none;
+  --bh-shadow-plate: 0 3px 5px rgba(56, 51, 44, 0.16);
+  --bh-shadow-plate-sm: 0 1.5px 2.5px rgba(56, 51, 44, 0.16);
+  --bh-shadow-plate-lg: 0 6px 9px rgba(56, 51, 44, 0.20);
+  --bh-shadow-sticker:
+    0 7px 12px rgba(56, 51, 44, 0.16),
+    0 1px 1.5px rgba(56, 51, 44, 0.06);
+
+  /* ------------------------------------------------------------------------
+     11. Signature Component Metrics & Tilts
+     ------------------------------------------------------------------------ */
+  --bh-app-max-width: 440px;
+  --bh-tablet-max-width: 560px;
+  --bh-capsule-height: 56px;
+  --bh-round-key-size: 38px;
+  --bh-pill-height: 30px;
+  --bh-thin-bar-height: 4px;
+  --bh-tabbar-height: 70px;
+
+  --bh-tilt-plate: -3deg;
+  --bh-tilt-note: -1.4deg;
+  --bh-tilt-sticker-a: -6deg;
+  --bh-tilt-sticker-b: 4.5deg;
+  --bh-tilt-sticker-c: 2.5deg;
+
+  /* Motion */
+  --bh-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --bh-dur-fast: 160ms;
+  --bh-dur-mid: 280ms;
+}
+
+/* Narrow phone adjustments (390–402px) per DESIGN.md Section 8 */
+@media (max-width: 405px) {
+  :root {
+    --bh-text-cover: 44px;
+    --bh-text-sheet: 34px;
+    --bh-text-detail: 27px;
+  }
+}
